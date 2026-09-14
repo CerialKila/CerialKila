@@ -1,22 +1,7 @@
-Hi, I'm Lucas 👋
+Hi, I'm Lucas
 
 I'm a Computer Engineering student at UBC interested in software, hardware, and AI. I enjoy building practical projects and exploring how technology can solve real-world problems.
 
-🔧 Currently interested in: Computer Engineering, AI, embedded systems, and brain-computer interfaces 
-🌱 Learning: Software development, hardware systems, and engineering fundamentals 
-🏊 Outside of coding: Lifeguarding, swimming, STEM outreach, and first aid
-
-<!--
-**CerialKila/CerialKila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently interested in: Computer Engineering, AI, embedded systems, and brain-computer interfaces 
+Learning: Software development, hardware systems, and engineering fundamentals 
+Outside of coding: Lifeguarding, swimming, STEM outreach, and first aid
